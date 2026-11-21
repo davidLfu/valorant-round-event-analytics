@@ -1,0 +1,3412 @@
+[
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 21,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 22,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 23,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-01",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 24,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 21,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 22,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 23,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-02",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 24,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 21,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 22,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 23,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-03",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 24,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-04",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-05",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-06",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-07",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-08",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 21,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-09",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 21,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-10",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 21,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 21,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-11",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 22,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 21,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 22,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 23,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 24,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 25,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 26,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 27,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-12",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 28,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-13",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 21,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 22,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-14",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 23,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 3,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 4,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 5,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 6,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 7,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 8,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 9,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 10,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 11,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 12,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 13,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 14,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 15,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 16,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "bravo",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 17,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 18,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 19,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 20,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-15",
+    "map_number": 1,
+    "map_name": "Haven",
+    "round_number": 21,
+    "attack_team": "bravo",
+    "defense_team": "alpha",
+    "first_kill_team": "alpha",
+    "winner_team": "alpha"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 1,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "bravo"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 2,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "alpha",
+    "winner_team": "unknown"
+  },
+  {
+    "match_id": "demo-series-00",
+    "map_number": 1,
+    "map_name": "Ascent",
+    "round_number": 0,
+    "attack_team": "alpha",
+    "defense_team": "bravo",
+    "first_kill_team": "bravo",
+    "winner_team": "alpha"
+  }
+]
