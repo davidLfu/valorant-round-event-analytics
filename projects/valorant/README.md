@@ -1,5 +1,7 @@
 # Reading the VALORANT code
 
+[Project overview](../../README.md) · [Walkthrough](../../docs/walkthrough.md) · [PDF guide](../../docs/walkthrough.pdf)
+
 Use [the main README](../../README.md) to run the fixture. The [walkthrough](../../docs/walkthrough.md) / [PDF](../../docs/walkthrough.pdf) includes examples of duplicates, conflicting outcomes and missing first kills.
 
 ## Start with a single event

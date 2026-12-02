@@ -1,10 +1,28 @@
+<p align="center">
+  <img src="docs/cover.png" alt="VALORANT Round-Event Analytics - illustrated project cover" width="880">
+</p>
+
 # VALORANT Round-Event Analytics
+
+Round-event validation, quarantine and SQL metrics using synthetic data.
+
+[![Project checks](https://github.com/davidLfu/valorant-round-event-analytics/actions/workflows/checks.yml/badge.svg)](https://github.com/davidLfu/valorant-round-event-analytics/actions/workflows/checks.yml)
+
+[Quick start](#run-the-example) · [Walkthrough](docs/walkthrough.md) · [PDF guide](docs/walkthrough.pdf) · [Code map](projects/valorant/README.md)
+
+---
 
 A duplicate round or an impossible winner can change an esports metric without making the final number look obviously wrong. This project focuses on catching those problems before calculating the statistics, and keeping enough evidence to explain what was excluded.
 
 It uses **synthetic VALORANT-style events**, not real VCT results. The fixture deliberately contains invalid and repeated records so the expected behavior can be tested. Python validates the events, SQLite enforces their relationships, and SQL calculates attack-side win rates and first-kill conversion by map name.
 
-![VALORANT project cover](docs/cover.png)
+### At a glance
+
+| Source | Included example | Analysis focus |
+| --- | --- | --- |
+| Synthetic events | 16 fictional match-map combinations | Data quality and relational integrity |
+
+**Saved fixture:** 341 records / 338 accepted / 1 duplicate / 2 rejected.
 
 ## Run the example
 
@@ -51,3 +69,7 @@ Run `python -m unittest discover -s tests -v`. The seven tests cover duplicate c
 A useful extension would be an explicit correction/version policy or a permitted real-data adapter. Neither is implemented now. There is no live feed or Riot/GRID connection.
 
 Developed with AI assistance as a student portfolio project. This is independent of Riot Games and uses generated cover artwork rather than an application screenshot.
+
+---
+
+**More projects:** [F1 Team & Session Explorer](https://github.com/davidLfu/f1-team-session-explorer) · [NFL Team & Game Explorer](https://github.com/davidLfu/nfl-team-game-explorer)
